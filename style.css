@@ -1,0 +1,224 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* HEADER */
+
+header {
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo-contenedor img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d48fa3;
+}
+
+.cart-icon {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* BANNER */
+
+.banner {
+    background-color: #fcf2f2;
+    padding: 60px;
+    border-radius: 15px;
+}
+
+.subtitulo {
+    color: #d48fa3;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.titulo-principal {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+}
+
+.btn-principal {
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #333333;
+}
+
+/* TITULOS */
+
+.destacados-titulo,
+.titulo-seccion {
+    font-family: 'Playfair Display', serif;
+}
+
+/* PRODUCTOS */
+
+.producto-card {
+    background-color: #f8f1f1;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+.producto-img-container {
+    width: 160px;
+    height: 160px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.producto-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.producto-info h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.producto-info p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.precio {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.btn-comprar {
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #333333;
+}
+
+/* NOSOTROS */
+
+#nosotros p {
+    color: #555555;
+}
+
+/* BENEFICIOS */
+
+.beneficios-contenedor {
+    background-color: #f6dbde;
+}
+
+.beneficio-card {
+    text-align: center;
+}
+
+.icono-caja {
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+}
+
+.beneficio-card h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.beneficio-card p {
+    color: #555555;
+    font-size: 14px;
+}
+
+/* CONTACTO */
+
+.contacto-item {
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #eeeeee;
+    color: #888888;
+    font-size: 13px;
+}
+
+/* RESPONSIVE EXTRA */
+
+@media(max-width: 768px) {
+
+    .banner {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .titulo-principal {
+        font-size: 38px;
+    }
+
+}
